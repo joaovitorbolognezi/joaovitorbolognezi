@@ -8,7 +8,7 @@
 
 ☁️ Currently studying Cloud Computing, AWS and DevOps
 
-🎓 Software Engineering Student — Unicesumar (Expected graduation: December 2028)
+🎓 Software Engineering Student - Unicesumar (Expected graduation: December 2028)
  
 📍 Based in Maringá, Brazil 🇧🇷
  
@@ -31,7 +31,14 @@ Currently, I'm focusing on **AWS, Docker, Linux and DevOps practices**.
 **Software Engineering Developer — LiveSEO**
 *Oct 2026 – Present*
 
-- 
+Working with **TypeScript, NestJS, Python, MySQL and AWS**.
+Building **AI agent tooling** for internal teams: APIs, CLIs and integrations with AI coding assistants.
+
+- Designed and developed, as the sole developer, an internal platform for sharing and governing AI agent workflows across teams, covering backend, database, CLI and documentation.
+- Built REST APIs with **NestJS + Prisma**, including versioning, review workflows and role-based access control.
+- Built the platform's command set in **Python** inside the company's existing internal CLI, bringing it into developers' daily workflow.
+- Worked with **cloud file storage on AWS** and automated testing.
+- Contributed fixes and features to the company's web platform (**Vue 3**).
 
 **Software Engineering Intern — March**
 *May 2026 – Oct 2026*
